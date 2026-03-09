@@ -1,7 +1,7 @@
 import argparse
 from datetime import datetime, timedelta
 
-def stamp_badge(in_time_str=None, md_file="sticket.md"):
+def stamp_badge(in_time_str=None, md_file=r"C:\Users\m.borghi\Vault\Vault\Tecnocasa\timbrature.md"):
     if in_time_str is None:
         now = datetime.now()
         in_time = now.strftime("%H:%M")
